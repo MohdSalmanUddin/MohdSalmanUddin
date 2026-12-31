@@ -30,3 +30,9 @@ I turn manual finance and business processes into working Odoo systems, from req
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square)
 ![Huawei Cloud](https://img.shields.io/badge/Huawei_Cloud-C7000B?style=flat-square)
 ![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+## Activity
+
+Most of my work lives in private client repositories.
+
+![GitHub metrics](./github-metrics.svg)
